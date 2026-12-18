@@ -4,3 +4,4 @@ target/
 .idea/
 .vscode/
 db.properties
+INTERVIEW_NOTES.md
